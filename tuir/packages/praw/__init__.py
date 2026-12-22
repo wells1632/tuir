@@ -67,7 +67,7 @@ class Config(object):  # pylint: disable=R0903
                  'captcha':             'captcha/',
                  'clearflairtemplates': 'api/clearflairtemplates/',
                  'collapse_message':    'api/collapse_message/',
-                 'comment':             'api/comment/',
+                 'comment':             'api/comment',
                  'comment_replies':     'message/comments/',
                  'comments':            'comments/',
                  'compose':             'api/compose/',
